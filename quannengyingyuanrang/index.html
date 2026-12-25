@@ -1,0 +1,912 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全能影院_家庭影院方案_私人影院设计</title>
+<meta name="description" content="全能影院专注家庭影院与私人影院整体方案，涵盖音响系统、激光投影、声学设计与影音安装调试，为观影与娱乐提供一站式服务。">
+<meta name="keywords" content="全能影院,家庭影院方案,私人影院设计,音响系统,激光投影">
+<link rel="canonical" href="https://www.quannengyingyuan.example/">
+<meta property="og:title" content="全能影院_家庭影院方案_私人影院设计">
+<meta property="og:description" content="全能影院专注家庭影院与私人影院整体方案，涵盖音响系统、激光投影、声学设计与影音安装调试。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "全能影院",
+  "url": "https://www.quannengyingyuan.example/",
+  "description": "全能影院提供家庭影院方案、私人影院设计与影音系统安装调试服务。",
+  "foundingDate": "2012-05-18",
+  "areaServed": "中国",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-400-800-6688",
+    "contactType": "customer service",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#12305a;
+  --brand-2:#1f6f8b;
+  --accent:#e0a84e;
+  --bg:#f4f6fa;
+  --surface:#ffffff;
+  --ink:#17202e;
+  --muted:#586475;
+  --line:#dde3ec;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(18,48,90,.10);
+  --container:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+.container{width:min(92%,var(--container));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.25rem;letter-spacing:.5px;color:var(--brand)}
+.logo-mark{
+  width:38px;height:38px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;font-size:.95rem;font-weight:700;box-shadow:var(--shadow)
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.45rem .8rem;font-size:.9rem
+}
+.nav{display:flex;align-items:center;gap:1.4rem;list-style:none;margin:0;padding:0}
+.nav a{position:relative;font-size:.95rem;color:var(--muted);padding:.3rem 0;transition:color .25s}
+.nav a::after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:0;background:var(--accent);transition:width .25s}
+.nav a:hover,.nav a:focus-visible{color:var(--brand)}
+.nav a:hover::after,.nav a:focus-visible::after{width:100%}
+.nav a:focus-visible{outline:2px solid var(--brand-2);outline-offset:4px;border-radius:4px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border-radius:999px;padding:.65rem 1.35rem;font-weight:600;border:0;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(18,48,90,.22)}
+.btn-ghost{background:transparent;border:1px solid var(--line);color:var(--brand)}
+.btn-ghost:hover{background:#eef3f9}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(3rem,7vw,6rem) 0 clamp(3rem,6vw,5rem);
+  background:
+    radial-gradient(900px 500px at 85% 10%,rgba(31,111,139,.16),transparent 60%),
+    radial-gradient(700px 500px at 10% 90%,rgba(224,168,78,.14),transparent 60%),
+    linear-gradient(180deg,#ffffff 0%,#eef2f8 100%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.eyebrow{
+  display:inline-block;background:rgba(18,48,90,.08);color:var(--brand);
+  padding:.3rem .9rem;border-radius:999px;font-size:.82rem;font-weight:600;letter-spacing:.5px
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.2vw,3.1rem);line-height:1.25;margin:.9rem 0 1rem;
+  letter-spacing:.5px
+}
+.hero h1 span{color:var(--brand-2)}
+.hero p.lead{color:var(--muted);font-size:clamp(.98rem,1.25vw,1.08rem);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.hero-figure{position:relative}
+.hero-figure img{
+  border-radius:22px;box-shadow:0 24px 60px rgba(18,48,90,.22);
+  aspect-ratio:4/3;object-fit:cover;width:100%
+}
+.hero-badge{
+  position:absolute;bottom:-18px;left:-12px;background:var(--surface);
+  border-radius:14px;padding:.7rem 1rem;box-shadow:var(--shadow);
+  display:flex;align-items:center;gap:.7rem;font-size:.85rem
+}
+.hero-badge strong{color:var(--brand);font-size:1.15rem;line-height:1}
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:clamp(2rem,4vw,3rem);
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow)
+}
+.stat{text-align:center}
+.stat b{display:block;font-size:clamp(1.2rem,2.4vw,1.7rem);color:var(--brand)}
+.stat span{font-size:.84rem;color:var(--muted)}
+
+/* Sections */
+section{padding:clamp(3rem,6vw,5.5rem) 0}
+.section-head{max-width:46rem;margin-bottom:2.2rem}
+.section-head h2{
+  font-size:clamp(1.5rem,2.8vw,2.1rem);margin:.4rem 0 .6rem;line-height:1.3
+}
+.section-head p{color:var(--muted);margin:0}
+.tag-label{
+  color:var(--brand-2);font-weight:700;font-size:.82rem;letter-spacing:2px;text-transform:uppercase
+}
+
+/* Feature cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;gap:.6rem
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 38px rgba(18,48,90,.14);border-color:#c9d6e8}
+.card:focus-within{outline:2px solid var(--brand-2);outline-offset:2px}
+.card-index{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:rgba(31,111,139,.10);color:var(--brand-2);font-weight:800
+}
+.card h3{margin:.2rem 0 0;font-size:1.08rem}
+.card p{margin:0;color:var(--muted);font-size:.93rem}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:var(--surface);color:var(--muted);
+  border-radius:999px;padding:.4rem 1rem;font-size:.88rem;transition:.2s
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.is-active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;
+  background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:.35rem .8rem
+}
+.search-box input{border:0;outline:0;background:transparent;font-size:.9rem;width:min(46vw,190px);color:var(--ink)}
+.search-box button{border:0;background:transparent;color:var(--brand-2);font-weight:600;font-size:.85rem}
+
+.solution-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.solution{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s
+}
+.solution:hover{transform:translateY(-6px);box-shadow:0 18px 38px rgba(18,48,90,.14)}
+.solution img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.solution-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.solution-body h3{margin:0;font-size:1.05rem}
+.solution-body p{margin:0;color:var(--muted);font-size:.9rem;flex:1}
+.meta-row{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-top:.4rem}
+.tag{font-size:.75rem;background:#eef3f9;color:var(--brand);border-radius:999px;padding:.16rem .6rem}
+.actions{display:flex;gap:.6rem;align-items:center;margin-top:.6rem}
+.like-btn,.save-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .8rem;
+  font-size:.82rem;color:var(--muted);display:inline-flex;gap:.35rem;align-items:center;transition:.2s
+}
+.like-btn:hover,.save-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.like-btn.is-liked{background:#fdeeee;border-color:#e6a5a5;color:#b23b3b}
+.save-btn.is-saved{background:#eaf6f0;border-color:#9ecdb6;color:#1d7a55}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem 0}
+
+/* Process */
+.process{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;
+  counter-reset:step
+}
+.step{
+  position:relative;background:var(--surface);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.6rem 1.3rem 1.3rem
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-16px;left:1.2rem;
+  width:36px;height:36px;border-radius:50%;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-weight:800;font-size:.9rem
+}
+.step h3{margin:.4rem 0 .5rem;font-size:1.02rem}
+.step p{margin:0;color:var(--muted);font-size:.9rem}
+
+/* Review / news */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:start}
+.review-list{display:flex;flex-direction:column;gap:1rem}
+.review{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem
+}
+.review p{margin:0 0 .6rem;font-size:.94rem;color:#2c3646}
+.review-footer{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:var(--muted)}
+.author-btn{border:0;background:transparent;color:var(--brand-2);font-weight:600;padding:0}
+.author-btn:hover{text-decoration:underline}
+.news-panel{
+  background:linear-gradient(160deg,var(--brand),#1b4d6e);color:#fff;border-radius:var(--radius);
+  padding:1.6rem;box-shadow:var(--shadow)
+}
+.news-panel h3{margin:0 0 1rem;font-size:1.15rem}
+.news-panel ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.9rem}
+.news-panel li{border-left:2px solid rgba(255,255,255,.35);padding-left:.9rem;font-size:.9rem}
+.news-panel time{display:block;font-size:.76rem;color:rgba(255,255,255,.65);margin-top:.2rem}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:.8rem;max-width:56rem}
+.faq-item{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;border:0;background:transparent;padding:1rem 1.2rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-weight:600;color:var(--ink);font-size:.98rem
+}
+.faq-q:hover{background:#f7f9fc}
+.faq-q:focus-visible{outline:2px solid var(--brand-2);outline-offset:-2px}
+.faq-q .plus{color:var(--brand-2);font-size:1.2rem;transition:transform .25s;flex:none}
+.faq-item.is-open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-item.is-open .faq-a{max-height:300px}
+.faq-a p{margin:0;padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.92rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;border-radius:22px;padding:clamp(2rem,5vw,3.4rem);text-align:center;
+  box-shadow:0 20px 50px rgba(18,48,90,.25)
+}
+.cta h2{margin:0 0 .7rem;font-size:clamp(1.4rem,2.6vw,2rem)}
+.cta p{margin:0 auto 1.5rem;max-width:38rem;color:rgba(255,255,255,.86);font-size:.96rem}
+.cta .btn-white{background:#fff;color:var(--brand)}
+.cta .btn-white:hover{background:#eef3f9}
+.cta .btn-line{background:transparent;border:1px solid rgba(255,255,255,.6);color:#fff}
+.cta .btn-line:hover{background:rgba(255,255,255,.14)}
+
+/* Footer */
+.site-footer{background:#102542;color:#c9d5e6;padding:3rem 0 1.5rem;margin-top:clamp(2rem,4vw,3rem)}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .9rem}
+.site-footer p{font-size:.88rem;color:#9db0c8;margin:0 0 .6rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.55rem;font-size:.88rem}
+.site-footer a{color:#9db0c8;transition:color .2s}
+.site-footer a:hover,.site-footer a:focus-visible{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#7f93ad
+}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#102542;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;box-shadow:var(--shadow)
+}
+.toast.is-show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(16,37,66,.55);backdrop-filter:blur(4px);
+  display:none;place-items:center;padding:1rem;z-index:90
+}
+.modal-backdrop.is-open{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:440px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);animation:pop .25s ease
+}
+@keyframes pop{from{transform:translateY(12px) scale(.98);opacity:0}to{transform:none;opacity:1}}
+.modal h3{margin:0 0 .8rem;font-size:1.1rem}
+.modal p{color:var(--muted);font-size:.92rem;margin:0 0 1.2rem}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem}
+
+.back-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;display:grid;place-items:center;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70
+}
+.back-top.is-show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px)}
+.back-top:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:flex-start;gap:0;padding:.4rem 6%;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:var(--shadow)
+  }
+  .nav.is-open{max-height:340px;padding:.6rem 6% 1rem}
+  .nav li{width:100%;border-bottom:1px solid #eef2f8}
+  .nav li:last-child{border-bottom:0}
+  .nav a{display:block;padding:.75rem 0;font-size:.98rem}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .header-inner{position:relative}
+  .hero-badge{left:8px;bottom:-14px}
+  .site-footer{padding:2.2rem 0 1.2rem}
+}
+@media (max-width:480px){
+  .footer-grid{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%}
+  .cta .btn{width:100%}
+  .modal-actions{flex-direction:column-reverse}
+  .modal-actions .btn{width:100%}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="全能影院 首页">
+      <span class="logo-mark" aria-hidden="true">全影</span>
+      <span>全能影院</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav" id="main-nav">
+        <li><a href="#services">核心服务</a></li>
+        <li><a href="#solutions">方案库</a></li>
+        <li><a href="#process">服务流程</a></li>
+        <li><a href="#voices">口碑与资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">咨询预约</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">全能影院 · 影音空间整体方案</span>
+        <h1 id="hero-title">全能影院，让每一面墙都成为<span>沉浸观影</span>的舞台</h1>
+        <p class="lead">从客厅改造到独立影音室，全能影院以声学设计、光学规划与设备集成三条主线，把家庭影院方案落到每一处细节。现场勘测、图纸深化、施工监理与调音交付，由同一支团队全程跟进。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">预约免费勘测</a>
+          <a class="btn btn-ghost" href="#solutions">查看私人影院设计案例</a>
+        </div>
+        <div class="stats" role="list">
+          <div class="stat" role="listitem"><b>14年</b><span>影音行业深耕</span></div>
+          <div class="stat" role="listitem"><b>2600+</b><span>交付影音空间</span></div>
+          <div class="stat" role="listitem"><b>32城</b><span>上门服务覆盖</span></div>
+          <div class="stat" role="listitem"><b>4.9分</b><span>客户综合评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=1000&q=70" alt="全能影院打造的家庭影音室，墙面吸音板搭配大尺寸激光投影屏幕" loading="eager" width="1000" height="750">
+        <figcaption class="hero-badge">
+          <strong>120″</strong>
+          <span>激光投影 + 7.2.4 声道<br>典型家庭影院配置</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="services-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-label">Core Services</span>
+        <h2 id="services-title">全能影院提供的四类核心服务</h2>
+        <p>影音空间好不好用，取决于声学、光学、电气与动线的协同。全能影院把复杂工程拆成可验收的环节，让家庭影院方案不再停留在效果图上。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="card-index" aria-hidden="true">01</span>
+          <h3>声学设计与隔音</h3>
+          <p>依据房间比例与混响目标，规划吸音、扩散与低频陷阱位置，控制串音与回声，让对白清晰、低频干净，不牺牲日常居住舒适度。</p>
+        </article>
+        <article class="card">
+          <span class="card-index" aria-hidden="true">02</span>
+          <h3>激光投影与屏幕</h3>
+          <p>按观看距离、环境光与墙面条件匹配激光投影亮度与幕布增益，兼顾白天可用性与暗场层次，避免过亮刺眼或黑位发灰。</p>
+        </article>
+        <article class="card">
+          <span class="card-index" aria-hidden="true">03</span>
+          <h3>音响系统集成</h3>
+          <p>覆盖 5.1.2 至 11.2.4 多声道方案，功放、线材、嵌入音箱统一规划，预留升级空间，调试完成后交付完整的音箱点位图。</p>
+        </article>
+        <article class="card">
+          <span class="card-index" aria-hidden="true">04</span>
+          <h3>智能控制与调音</h3>
+          <p>一盏灯的场景切换、一句语音的开机联动，配合专业声学校准与画面调色，让设备操作回归简单，观影体验保持一致。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="solutions" aria-labelledby="solutions-title" style="background:linear-gradient(180deg,#ffffff,#eef2f8)">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-label">Solutions</span>
+        <h2 id="solutions-title">按空间与预算挑选私人影院设计</h2>
+        <p>下面六套方案均由全能影院实际项目归纳而来，可切换类别筛选，也可以直接搜索房间尺寸或设备关键字。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="方案筛选">
+        <button class="chip is-active" type="button" data-filter="all">全部方案</button>
+        <button class="chip" type="button" data-filter="living">客厅改造</button>
+        <button class="chip" type="button" data-filter="room">独立影音室</button>
+        <button class="chip" type="button" data-filter="smart">智能联动</button>
+        <label class="search-box">
+          <span class="sr-only">搜索方案</span>
+          <input type="search" id="solution-search" placeholder="搜索 大屏 / 隔音 / 全景声" aria-label="搜索影音方案">
+          <button type="button" id="search-clear">清空</button>
+        </label>
+      </div>
+
+      <div class="solution-grid" id="solution-grid">
+        <article class="solution" data-cat="living" data-key="客厅 激光投影 120英寸 全景声 沙发">
+          <img src="https://images.unsplash.com/photo-1567696911980-2eed69a46042?auto=format&fit=crop&w=800&q=70" alt="客厅改造的激光投影家庭影院，隐藏式音箱与深色吸音墙面" loading="lazy" width="800" height="500">
+          <div class="solution-body">
+            <h3>客厅昼夜可用影院</h3>
+            <p>面向 25–35㎡ 客厅，采用高亮激光投影配抗光幕，音箱嵌入吊顶与电视墙，白天可看球赛，夜间切换电影模式，家具与动线保持不变。</p>
+            <div class="meta-row"><span class="tag">客厅改造</span><span class="tag">120″ 抗光幕</span><span class="tag">5.1.2</span></div>
+            <div class="actions">
+              <button class="like-btn" type="button" data-count="36" aria-pressed="false">♡ 点赞 <span>36</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="solution" data-cat="room" data-key="独立影音室 隔音 声学 18平米 7.1.4">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="独立影音室内部，排椅正对巨幕，四周布置深色声学吸音板" loading="lazy" width="800" height="500">
+          <div class="solution-body">
+            <h3>18㎡独立影音室隔音方案</h3>
+            <p>以浮筑地面与弹性龙骨做结构隔音，混响控制在 0.35 秒区间，配置 7.1.4 全景声与两排观影位，适合别墅地下室与阁楼空间。</p>
+            <div class="meta-row"><span class="tag">独立影音室</span><span class="tag">结构隔音</span><span class="tag">7.1.4</span></div>
+            <div class="actions">
+              <button class="like-btn" type="button" data-count="52" aria-pressed="false">♡ 点赞 <span>52</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="solution" data-cat="smart" data-key="智能中控 一键场景 语音 灯光联动 影院">
+          <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=70" alt="影音室智能控制面板与灯光场景联动，墙面嵌装触摸屏" loading="lazy" width="800" height="500">
+          <div class="solution-body">
+            <h3>一键观影的智能联动</h3>
+            <p>把幕布、投影、功放、灯光与空调接入统一中控，形成观影、游戏、K歌与离家四种场景，手机、语音与墙面面板均可触发。</p>
+            <div class="meta-row"><span class="tag">智能联动</span><span class="tag">场景中控</span><span class="tag">语音控制</span></div>
+            <div class="actions">
+              <button class="like-btn" type="button" data-count="28" aria-pressed="false">♡ 点赞 <span>28</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="solution" data-cat="room" data-key="小户型 影音室 微影院 隔音 12平米 卧室">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="小面积微影院空间，壁挂音箱配短焦投影，紧凑式观影座位" loading="lazy" width="800" height="500">
+          <div class="solution-body">
+            <h3>12㎡微影院紧凑方案</h3>
+            <p>为次卧或书房改造设计，利用短焦投影与壁挂音箱压缩设备占地，声学处理集中在第一反射点，小空间也能获得干净的人声表现。</p>
+            <div class="meta-row"><span class="tag">独立影音室</span><span class="tag">短焦投影</span><span class="tag">小空间</span></div>
+            <div class="actions">
+              <button class="like-btn" type="button" data-count="41" aria-pressed="false">♡ 点赞 <span>41</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="solution" data-cat="living" data-key="客厅 电视墙 影音柜 音响 隐形安装">
+          <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=800&q=70" alt="客厅电视墙影音柜，嵌入式音响与隐藏走线的家庭影院布置" loading="lazy" width="800" height="500">
+          <div class="solution-body">
+            <h3>隐形化电视墙影音</h3>
+            <p>把中置、低音与功放藏进定制柜体，线材预埋于墙体，视觉上与客厅家具融为一体，适合注重整体装修风格的年轻家庭。</p>
+            <div class="meta-row"><span class="tag">客厅改造</span><span class="tag">定制柜体</span><span class="tag">隐藏走线</span></div>
+            <div class="actions">
+              <button class="like-btn" type="button" data-count="19" aria-pressed="false">♡ 点赞 <span>19</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="solution" data-cat="smart" data-key="游戏 影音室 低延迟 电竞 高刷新 调试">
+          <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=70" alt="影音室游戏模式下的低延迟大屏画面，配合环绕音箱与氛围灯" loading="lazy" width="800" height="500">
+          <div class="solution-body">
+            <h3>观影与游戏双模式调校</h3>
+            <p>针对游戏场景单独做输入延迟与色彩校准，切换到手柄即自动降低画面处理强度，同时保留电影模式的对比度与黑位表现。</p>
+            <div class="meta-row"><span class="tag">智能联动</span><span class="tag">低延迟调校</span><span class="tag">双模式</span></div>
+            <div class="actions">
+              <button class="like-btn" type="button" data-count="33" aria-pressed="false">♡ 点赞 <span>33</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="empty-tip" hidden>没有匹配的方案，换个关键字试试，或预约顾问按房间条件推荐。</p>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="process-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-label">Process</span>
+        <h2 id="process-title">从勘测到交付的五个步骤</h2>
+        <p>家庭影院方案的落地依赖图纸与现场的一致性。全能影院在每一步都留下可回溯的记录，减少后期返工与设备错配。</p>
+      </div>
+      <div class="process">
+        <div class="step">
+          <h3>现场勘测</h3>
+          <p>测量房间尺寸、门窗位置与梁柱走向，评估电源条件、楼板承重与可走线路径，形成原始数据记录。</p>
+        </div>
+        <div class="step">
+          <h3>方案与图纸</h3>
+          <p>输出设备清单、音箱点位图、灯位图与吸音材料布置图，标注每一处尺寸，便于与装修方对接施工。</p>
+        </div>
+        <div class="step">
+          <h3>隐蔽工程施工</h3>
+          <p>线材预埋、强弱电分离与隔音结构施工同步推进，关键节点现场验收并拍照留档。</p>
+        </div>
+        <div class="step">
+          <h3>设备安装</h3>
+          <p>投影、幕布、音箱与中控按图纸定位安装，校准吊装水平与朝向角度，检查每一路信号通道。</p>
+        </div>
+        <div class="step">
+          <h3>调音交付</h3>
+          <p>进行声压与延迟校准、画面色彩调整与场景编程，交付操作手册并提供复检服务。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" aria-labelledby="voices-title" style="background:linear-gradient(180deg,#eef2f8,#ffffff)">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-label">Voices &amp; News</span>
+        <h2 id="voices-title">业主口碑与影音行业动态</h2>
+        <p>不同房型、不同预算的业主反馈，以及对家庭影院设备与设计趋势的持续跟踪记录。</p>
+      </div>
+      <div class="split">
+        <div class="review-list">
+          <article class="review">
+            <p>“客厅只有三面能走线，顾问把中置藏进电视柜，投影吊装位置也考虑到了沙发坐姿，晚上看电影不用再垫靠枕。”</p>
+            <div class="review-footer">
+              <button class="author-btn" type="button" data-author="周先生 · 杭州西湖区" data-role="客厅影院业主" data-note="客厅改造，120英寸激光投影，5.1.2声道，工期9天。">周先生 · 杭州西湖区</button>
+              <span>客厅改造</span>
+            </div>
+          </article>
+          <article class="review">
+            <p>“地下室隔音是最大顾虑，做完之后楼上基本听不到，低音也不再轰头，调试环节把每个声道的声音位置都讲清楚了。”</p>
+            <div class="review-footer">
+              <button class="author-btn" type="button" data-author="林女士 · 苏州园区" data-role="独立影音室业主" data-note="18平方米影音室，结构隔音，7.1.4全景声，双排座椅。">林女士 · 苏州园区</button>
+              <span>独立影音室</span>
+            </div>
+          </article>
+          <article class="review">
+            <p>“孩子想看动画、大人想看球赛，一键切换场景很省事，面板上图标简单，家里老人也会用，日常维护没有额外负担。”</p>
+            <div class="review-footer">
+              <button class="author-btn" type="button" data-author="陈先生 · 成都武侯区" data-role="智能联动方案业主" data-note="客厅与餐厅联动中控，四组场景预设，语音与面板双向控制。">陈先生 · 成都武侯区</button>
+              <span>智能联动</span>
+            </div>
+          </article>
+        </div>
+        <aside class="news-panel" aria-labelledby="news-title">
+          <h3 id="news-title">影音动态简报</h3>
+          <ul>
+            <li>激光投影光源寿命与散热方式成为家庭影院方案的新关注点，吊顶预留风道逐渐常态化。<time>2026-12-18</time></li>
+            <li>小面积微影院的需求增长明显，短焦投影与壁挂音箱的组合在小户型方案中出现频率提升。<time>2026-12-09</time></li>
+            <li>全景声片源持续丰富，置业人群在咨询私人影院设计时更关注音箱点位预留与未来升级空间。<time>2026-11-27</time></li>
+            <li>影音室灯光多情景控制被写入更多装修清单，观影场景与清洁模式可分别设定亮度。<time>2026-11-15</time></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-label">FAQ</span>
+        <h2 id="faq-title">关于家庭影院与私人影院设计的常见问题</h2>
+        <p>以下问题来自全能影院顾问的日常咨询记录，点击可展开查看回答。</p>
+      </div>
+      <div class="faq" id="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>客厅做全能影院，需要大动装修吗？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>不一定。多数客厅改造集中在吊顶音箱位、电视墙走线与幕布安装三处，若现有吊顶可开孔，墙内存在空管或可走隐形线槽，装修影响可以控制得很小。顾问会在勘测时明确可施工范围。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>隔音和声学处理是一回事吗？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>两者目标不同。隔音解决声音向外传递与外部噪声进入的问题，依赖质量与密封结构；声学处理解决房间内部的反射与混响，依靠吸音与扩散。全能影院在方案中会分开计算，避免只贴吸音棉却无法隔音的情况。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>投影亮度怎么选才够用？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>取决于屏幕尺寸、观看距离与窗户遮光条件。客厅白天使用通常需要更高亮度与抗光幕配合；独立影音室可适当降低亮度要求，把预算放在对比度与画面均匀性上。服务过程中会给出具体数值建议。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>交付后会提供哪些资料？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>包括设备清单与保修信息、音箱点位图、线材走向图、场景操作说明以及调试参数记录。后续更换设备或增加声道时，可依据这些图纸快速定位。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="cta">
+        <h2 id="contact-title">预约一次免费勘测，把想法变成可施工的方案</h2>
+        <p>留下房间面积与使用需求，全能影院顾问会给出配置建议、工期预估与预算区间，并提供同类户型的私人影院设计参考。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <button class="btn btn-white" type="button" id="copy-link">复制咨询链接</button>
+          <button class="btn btn-line" type="button" id="share-btn">分享给家人</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>全能影院</h3>
+        <p>专注家庭影院方案、私人影院设计与影音系统集成，覆盖勘测、施工、调试与售后复检的全周期服务。</p>
+        <p>服务热线：400-800-6688</p>
+      </div>
+      <div>
+        <h3>服务项目</h3>
+        <ul>
+          <li><a href="#services">声学设计与隔音</a></li>
+          <li><a href="#services">激光投影与屏幕</a></li>
+          <li><a href="#services">音响系统集成</a></li>
+          <li><a href="#services">智能控制与调音</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>方案参考</h3>
+        <ul>
+          <li><a href="#solutions">客厅改造方案</a></li>
+          <li><a href="#solutions">独立影音室方案</a></li>
+          <li><a href="#solutions">智能联动方案</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>城市服务</h3>
+        <ul>
+          <li>杭州 · 苏州 · 南京</li>
+          <li>上海 · 宁波 · 合肥</li>
+          <li>成都 · 重庆 · 西安</li>
+          <li>广州 · 深圳 · 武汉</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 全能影院 · 家庭影院方案与私人影院设计服务</span>
+      <span>隐私政策 · 服务条款 · 备案信息</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" type="button" id="back-top" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div class="modal">
+    <h3 id="modal-title">顾问信息</h3>
+    <p id="modal-body"></p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="modal-close">关闭</button>
+      <a class="btn btn-primary" href="#contact" id="modal-go">预约勘测</a>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* 移动端导航折叠 */
+  var toggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('main-nav');
+  if(toggle && nav){
+    toggle.addEventListener('click', function(){
+      var open = nav.classList.toggle('is-open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.textContent = open ? '收起' : '菜单';
+    });
+    nav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 768){
+        nav.classList.remove('is-open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent = '菜单';
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('is-show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('is-show'); }, 2200);
+  }
+
+  /* 方案筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('solution-search');
+  var clearBtn = document.getElementById('search-clear');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#solution-grid .solution'));
+  var emptyTip = document.getElementById('empty-tip');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (activeCat === 'all') || (card.dataset.cat === activeCat);
+      var text = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      activeCat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  if(searchInput){
+    var t = null;
+    searchInput.addEventListener('input', function(){
+      clearTimeout(t);
+      t = setTimeout(applyFilter, 120);
+    });
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+    });
+  }
+  if(clearBtn){
+    clearBtn.addEventListener('click', function(){
+      searchInput.value = '';
+      applyFilter();
+      searchInput.focus();
+      showToast('已清空搜索条件');
+    });
+  }
+
+  /* 点赞与收藏 */
+  cards.forEach(function(card){
+    var like = card.querySelector('.like-btn');
+    var save = card.querySelector('.save-btn');
+
+    if(like){
+      like.addEventListener('click', function(){
+        var liked = like.classList.toggle('is-liked');
+        var base = parseInt(like.dataset.count, 10);
+        var n = liked ? base + 1 : base;
+        like.querySelector('span').textContent = n;
+        like.setAttribute('aria-pressed', liked ? 'true' : 'false');
+        like.childNodes[0].nodeValue = liked ? '♥ 已赞 ' : '♡ 点赞 ';
+        showToast(liked ? '感谢点赞，已记录你的偏好' : '已取消点赞');
+      });
+    }
+    if(save){
+      save.addEventListener('click', function(){
+        var saved = save.classList.toggle('is-saved');
+        save.setAttribute('aria-pressed', saved ? 'true' : 'false');
+        save.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+        showToast(saved ? '方案已收藏，可随时回来查看' : '已取消收藏');
+      });
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('is-open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 作者信息弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modal-title');
+  var modalBody = document.getElementById('modal-body');
+  var modalClose = document.getElementById('modal-close');
+  var modalGo = document.getElementById('modal-go');
+
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    modal.classList.add('is-open');
+  }
+  function closeModal(){ modal.classList.remove('is-open'); }
+
+  document.querySelectorAll('.author-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var name = btn.dataset.author;
+      var role = btn.dataset.role;
+      var note = btn.dataset.note;
+      openModal('业主信息 · ' + name, role + '。' + note + ' 全能影院顾问保留完整施工记录，可在预约勘测时查看同户型图纸与调试数据。');
+    });
+  });
+  if(modalClose) modalClose.addEventListener('click', closeModal);
+  if(modalGo) modalGo.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('is-open')) closeModal();
+  });
+
+  /* 复制链接 / 分享 */
+  var copyLink = document.getElementById('copy-link');
+  if(copyLink){
+    copyLink.addEventListener('click', function(){
+      var text = '全能影院 · 家庭影院方案与私人影院设计 ' + window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('咨询链接已复制，可粘贴给顾问或家人');
+        }).catch(function(){
+          showToast('链接：' + window.location.href);
+        });
+      } else {
+        showToast('请复制地址栏链接：' + window.location.href);
+      }
+    });
+  }
+  var shareBtn = document.getElementById('share-btn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      var data = {
+        title: '全能影院_家庭影院方案_私人影院设计',
+        text: '一起看看全能影院的家庭影院方案与私人影院设计参考。',
+        url: window.location.href
+      };
+      if(navigator.share){
+        navigator.share(data).then(function(){
+          showToast('分享完成');
+        }).catch(function(){});
+      } else {
+        showToast('已准备分享文案，复制链接发给家人即可');
+      }
+    });
+  }
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('back-top');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('is-show'); }
+    else { backTop.classList.remove('is-show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
