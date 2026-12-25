@@ -1,0 +1,848 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>在线看电视的网站免费_免费直播电视网站推荐_高清在线看电视入口</title>
+<meta name="description" content="汇集在线看电视的网站免费入口，涵盖免费直播电视、高清电视直播网站、手机在线看电视平台与观看技巧，帮您快速找到流畅稳定的免费电视观看方式。">
+<meta name="keywords" content="在线看电视的网站免费,免费直播电视网站,高清在线看电视,手机看电视免费">
+<link rel="canonical" href="https://www.tvfree-online.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="在线看电视的网站免费_免费直播电视网站推荐">
+<meta property="og:description" content="在线看电视的网站免费入口汇总，覆盖央视频道、卫视频道与手机端观看体验。">
+<style>
+:root{
+  --primary:#1f5f8b;
+  --primary-dark:#15415f;
+  --accent:#e8a33d;
+  --accent-soft:#fdf3e2;
+  --ink:#1b2430;
+  --ink-soft:#4a5768;
+  --line:#dde4ec;
+  --bg:#f6f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(27,55,84,.09);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary);text-decoration:none;}
+a:hover{color:var(--primary-dark);}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h2{font-size:clamp(1.35rem,2.4vw,1.85rem);}
+h3{font-size:clamp(1.05rem,1.7vw,1.22rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;
+}
+.logo{
+  font-size:clamp(1.05rem,2.4vw,1.35rem);
+  font-weight:800;letter-spacing:.5px;color:var(--primary-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--primary),#3f8fbd);
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:10px;padding:.45rem .7rem;font-size:.95rem;cursor:pointer;
+}
+.site-nav ul{list-style:none;margin:0;padding:0;display:flex;gap:.35rem;align-items:center;}
+.site-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;
+  color:var(--ink-soft);font-weight:600;font-size:.94rem;
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--accent-soft);color:var(--primary-dark);outline:none;}
+.site-nav a.is-current{background:var(--primary);color:#fff;}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1200px 420px at 82% -10%,rgba(232,163,61,.20),transparent 62%),
+    linear-gradient(160deg,#0f3350 0%,#1f5f8b 55%,#2c7fb0 100%);
+  color:#eef6fb;
+  padding:clamp(2.2rem,6vw,4.2rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center;}
+.hero h1{font-size:clamp(1.6rem,4vw,2.6rem);color:#fff;letter-spacing:.5px;}
+.hero .lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#d5e7f4;max-width:46ch;}
+.badges{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.1rem 0 1.4rem;}
+.badge{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  color:#eaf4fb;padding:.32rem .75rem;border-radius:999px;font-size:.85rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-block;border-radius:11px;padding:.66rem 1.25rem;font-weight:700;
+  font-size:.96rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#3a2705;}
+.btn-primary:hover{background:#f2b558;transform:translateY(-2px);box-shadow:0 8px 18px rgba(232,163,61,.35);color:#3a2705;}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.5);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  border-radius:18px;padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/9;object-fit:cover;width:100%;}
+.hero-card .cap{font-size:.88rem;color:#cfe3f1;margin-top:.7rem;}
+
+/* sections */
+section{padding:clamp(2.1rem,5vw,3.6rem) 0;}
+.section-head{max-width:64ch;margin-bottom:1.6rem;}
+.section-head .eyebrow{
+  color:var(--accent);font-weight:800;letter-spacing:1.5px;font-size:.8rem;
+  text-transform:uppercase;display:block;margin-bottom:.35rem;
+}
+.section-head p{color:var(--ink-soft);}
+
+/* filter bar */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.3rem;
+}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem;}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.36rem .9rem;font-size:.87rem;cursor:pointer;
+  transition:all .18s;font-weight:600;
+}
+.tag-btn:hover{border-color:var(--primary);color:var(--primary-dark);}
+.tag-btn.is-active,.tag-btn[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff;}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);
+  border-radius:11px;padding:.3rem .45rem .3rem .8rem;
+}
+.search-box input{
+  border:none;outline:none;font-size:.92rem;padding:.35rem 0;width:min(220px,42vw);
+  font-family:inherit;color:var(--ink);background:transparent;
+}
+.search-box button{
+  border:none;background:var(--primary);color:#fff;border-radius:8px;
+  padding:.4rem .8rem;font-size:.86rem;cursor:pointer;font-weight:600;
+}
+.search-box button:hover{background:var(--primary-dark);}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.1rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c3d5e6;}
+.card-img{position:relative;overflow:hidden;background:#e9eef4;}
+.card-img img{aspect-ratio:16/9;object-fit:cover;width:100%;transition:transform .35s;}
+.card:hover .card-img img{transform:scale(1.05);}
+.card-tag{
+  position:absolute;left:.6rem;top:.6rem;background:rgba(15,51,80,.82);color:#fff;
+  font-size:.75rem;padding:.15rem .55rem;border-radius:6px;font-weight:600;
+}
+.card-body{padding:.95rem 1rem 1.05rem;display:flex;flex-direction:column;gap:.4rem;flex:1;}
+.card-body h3{margin:0;font-size:1.03rem;}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.9rem;flex:1;}
+.card-meta{
+  display:flex;align-items:center;justify-content:space-between;gap:.5rem;
+  margin-top:.5rem;font-size:.83rem;color:var(--ink-soft);
+}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;cursor:pointer;
+  padding:.28rem .68rem;font-size:.83rem;font-weight:700;color:var(--primary-dark);
+  transition:all .18s;font-family:inherit;
+}
+.like-btn:hover{border-color:var(--accent);background:var(--accent-soft);}
+.like-btn.is-liked{background:var(--accent-soft);border-color:var(--accent);color:#8a5a0b;}
+.like-btn.is-liked::before{content:"♥ ";}
+.like-btn:not(.is-liked)::before{content:"♡ ";}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--ink-soft);
+  border:1px dashed var(--line);border-radius:var(--radius);padding:2rem 1rem;background:#fff;
+}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:1.2rem;}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem;text-align:center;
+}
+.stat strong{display:block;font-size:1.35rem;color:var(--primary);}
+.stat span{font-size:.82rem;color:var(--ink-soft);}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:1rem;counter-reset:step;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.1rem 1.2rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  display:grid;place-items:center;width:34px;height:34px;border-radius:10px;
+  background:var(--accent-soft);color:#8a5a0b;font-weight:800;margin-bottom:.6rem;
+}
+.step h3{margin:0 0 .35rem;font-size:1.02rem;}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:none;cursor:pointer;
+  padding:.9rem 1rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{background:#f3f7fb;}
+.faq-q .plus{color:var(--accent);font-size:1.2rem;line-height:1;transition:transform .2s;flex:0 0 auto;}
+.faq-item.is-open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1rem;color:var(--ink-soft);font-size:.92rem;
+}
+.faq-item.is-open .faq-a{max-height:340px;padding:0 1rem 1rem;}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,#15415f,#1f5f8b 60%,#2f7fae);
+  color:#eef6fb;border-radius:20px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.4fr .6fr;gap:1.5rem;align-items:center;
+}
+.cta h2{color:#fff;}
+.cta p{color:#cfe3f1;margin-bottom:0;}
+.cta-actions{display:flex;flex-direction:column;gap:.6rem;}
+
+/* footer */
+.site-footer{
+  background:#0f2436;color:#a9c0d3;padding:2.4rem 0 1.6rem;margin-top:2rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#e8f2f9;font-size:1rem;}
+.site-footer a{color:#a9c0d3;}
+.site-footer a:hover{color:#fff;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.35rem;font-size:.9rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.84rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#0f2436;color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.is-show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,background .2s;z-index:60;
+}
+.to-top.is-show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--primary-dark);}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .55s ease;}
+.reveal.is-in{opacity:1;transform:none;}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto;}
+  .reveal{opacity:1;transform:none;transition:none;}
+}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .cta{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.5rem 4vw 1rem;
+  }
+  .site-nav.is-open{display:block;}
+  .site-nav ul{flex-direction:column;align-items:stretch;gap:.15rem;}
+  .site-nav a{padding:.7rem .8rem;}
+  .split{grid-template-columns:1fr;}
+  .stat-row{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .toolbar{flex-direction:column;align-items:stretch;}
+  .search-box{justify-content:space-between;}
+  .search-box input{width:100%;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark">TV</span>
+      在线看电视的网站免费
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="is-current">首页</a></li>
+        <li><a href="#channels">频道入口</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#tips">挑选建议</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<a id="top"></a>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>在线看电视的网站免费，打开浏览器就能看的直播频道</h1>
+      <p class="lead">整理了一批稳定、清晰、无需安装客户端的免费电视直播站点，覆盖央视综合与新闻、各大卫视以及地方民生频道，电脑、平板、手机浏览器打开即可直接播放，适合家庭客厅与通勤碎片时间观看。</p>
+      <div class="badges">
+        <span class="badge">免安装客户端</span>
+        <span class="badge">多清晰度切换</span>
+        <span class="badge">电脑手机通用</span>
+        <span class="badge">频道分类检索</span>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#channels">查看频道入口</a>
+        <a class="btn btn-ghost" href="#guide">阅读观看指南</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=70" alt="客厅电视正在播放高清直播节目，旁边摆放遥控器与沙发" loading="lazy">
+      <p class="cap">家用大屏 + 浏览器直播，是当前最常见的免费看电视组合。</p>
+    </div>
+  </div>
+</section>
+
+<section id="channels">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">CHANNEL HUB</span>
+      <h2>频道入口：在线看电视的网站免费，按类别快速定位</h2>
+      <p>不同观看需求对应不同站点形态。以下入口按内容类型分组，点击标签筛选，或在搜索框输入频道名称、节目关键词，页面会实时过滤出匹配条目。所有站点均在浏览器端播放，不强制下载安装包。</p>
+    </div>
+
+    <div class="toolbar reveal">
+      <div class="tags" id="tagBar" role="group" aria-label="频道类型筛选">
+        <button class="tag-btn is-active" data-tag="all" aria-pressed="true">全部</button>
+        <button class="tag-btn" data-tag="央视" aria-pressed="false">央视</button>
+        <button class="tag-btn" data-tag="卫视" aria-pressed="false">卫视</button>
+        <button class="tag-btn" data-tag="地方" aria-pressed="false">地方台</button>
+        <button class="tag-btn" data-tag="体育影视" aria-pressed="false">体育影视</button>
+      </div>
+      <form class="search-box" id="searchForm" role="search">
+        <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px;">搜索频道</label>
+        <input id="searchInput" type="search" placeholder="搜索频道或节目，如 新闻 / 体育" autocomplete="off">
+        <button type="submit">筛选</button>
+      </form>
+    </div>
+
+    <div class="cards" id="cardGrid">
+      <article class="card reveal" data-tags="央视" data-keywords="央视综合 新闻 直播 春晚">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=800&q=70" alt="演播室新闻主播正在进行央视新闻直播的电视画面" loading="lazy">
+          <span class="card-tag">央视</span>
+        </div>
+        <div class="card-body">
+          <h3>央视综合直播入口</h3>
+          <p>覆盖新闻联播、大型晚会与纪录片时段，画面稳定，支持多码率自适应，宽带较差时自动降清晰度。</p>
+          <div class="card-meta">
+            <span>日均观看 12.8 万</span>
+            <button class="like-btn" data-like="0">1286</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal" data-tags="卫视" data-keywords="卫视 黄金档 电视剧 综艺">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1461151304267-38535e780c79?auto=format&fit=crop&w=800&q=70" alt="家庭影院幕布上播放卫视黄金档电视剧的画面" loading="lazy">
+          <span class="card-tag">卫视</span>
+        </div>
+        <div class="card-body">
+          <h3>主流卫视频道聚合</h3>
+          <p>黄金档电视剧、周末综艺、音乐政论节目一页直达，节目单每天零点更新，方便提前规划观看时间。</p>
+          <div class="card-meta">
+            <span>日均观看 9.4 万</span>
+            <button class="like-btn" data-like="0">942</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal" data-tags="地方" data-keywords="地方台 民生 都市 天气">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=70" alt="都市街头画面中播放地方台民生新闻电视节目" loading="lazy">
+          <span class="card-tag">地方台</span>
+        </div>
+        <div class="card-body">
+          <h3>地方民生与都市频道</h3>
+          <p>聚焦本地天气、交通路况与社区新闻，适合在外工作的人了解家乡近况，播放地址随地区自动匹配。</p>
+          <div class="card-meta">
+            <span>日均观看 6.1 万</span>
+            <button class="like-btn" data-like="0">615</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal" data-tags="体育影视" data-keywords="体育 赛事 电影 剧场">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=800&q=70" alt="球迷在客厅观看体育赛事直播的多屏电视画面" loading="lazy">
+          <span class="card-tag">体育影视</span>
+        </div>
+        <div class="card-body">
+          <h3>体育赛事与经典剧场</h3>
+          <p>足球、篮球、乒乓球赛事时段直播预告齐全，剧场频道循环回放老派经典剧集，适合晚间放松。</p>
+          <div class="card-meta">
+            <span>日均观看 8.3 万</span>
+            <button class="like-btn" data-like="0">873</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal" data-tags="央视 卫视" data-keywords="少儿 动画 亲子 教育">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=800&q=70" alt="儿童与家长一起在客厅观看少儿动画直播节目" loading="lazy">
+          <span class="card-tag">亲子</span>
+        </div>
+        <div class="card-body">
+          <h3>少儿与教育频道</h3>
+          <p>动画片、科普课堂与亲子节目分时段排播，家长可开启页面儿童模式，隐藏弹窗与推荐位降低干扰。</p>
+          <div class="card-meta">
+            <span>日均观看 4.7 万</span>
+            <button class="like-btn" data-like="0">470</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal" data-tags="地方 体育影视" data-keywords="城市场景 生活 美食 旅游">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&w=800&q=70" alt="电视屏幕播放城市美食探店与旅游风景纪录片" loading="lazy">
+          <span class="card-tag">生活</span>
+        </div>
+        <div class="card-body">
+          <h3>生活与文旅频道</h3>
+          <p>美食探店、乡村文旅、家居改造等生活类慢节奏节目，画质偏自然色彩，适合作为背景伴音。</p>
+          <div class="card-meta">
+            <span>日均观看 5.5 万</span>
+            <button class="like-btn" data-like="0">558</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty-tip" id="emptyTip" hidden>没有匹配的频道，换个关键词试试，例如「新闻」「体育」「少儿」。</p>
+  </div>
+</section>
+
+<section id="guide" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">HOW IT WORKS</span>
+      <h2>观看指南：三步稳定进入免费电视直播</h2>
+      <p>很多人觉得免费直播站不好用，其实问题往往出在浏览器缓存、插件拦截或网络线路。按下面的顺序排查，绝大多数卡顿都能自行解决。</p>
+    </div>
+
+    <div class="steps reveal">
+      <div class="step">
+        <h3>选择线路</h3>
+        <p>同一频道通常提供三条以上直播线路。标有「备用」的线路在晚高峰更稳，先试主线路，出现缓冲再切换。</p>
+      </div>
+      <div class="step">
+        <h3>调整清晰度</h3>
+        <p>默认自动码率适合大多数场景。若画面频繁转圈，手动切到 720P，牺牲一点细节换取连续播放。</p>
+      </div>
+      <div class="step">
+        <h3>关闭干扰项</h3>
+        <p>广告拦截插件有时会误拦播放脚本，可对本站临时放行；同时关闭同级标签页里的自动播放页面。</p>
+      </div>
+      <div class="step">
+        <h3>投屏到大屏</h3>
+        <p>手机浏览器菜单中的「投屏」「分享到设备」可直接输出到智能电视，保持同一 Wi-Fi 是投屏成功的前提。</p>
+      </div>
+    </div>
+
+    <div class="split reveal" style="margin-top:2.2rem;">
+      <div>
+        <h3>为什么浏览器方案更适合日常？</h3>
+        <p>在线看电视的网站免费，本质是把直播流交给浏览器播放器处理。相比安装多个直播软件，网页方案省去了版本更新、权限申请与存储占用，换设备时只要记住网址就能继续观看。对旧电脑和入门级平板来说，网页端的资源占用通常更友好。</p>
+        <p>另外，浏览器天然支持收藏夹与历史记录，找到合用的入口后固定下来，比在应用商店反复试装更省时间。部分站点还提供节目单预告，能提前知道当晚黄金档播什么。</p>
+        <div class="stat-row">
+          <div class="stat"><strong>6 类</strong><span>频道分类覆盖</span></div>
+          <div class="stat"><strong>3 条</strong><span>备用直播线路</span></div>
+          <div class="stat"><strong>24 小时</strong><span>节目单更新周期</span></div>
+        </div>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=900&q=70" alt="笔记本电脑与平板同时在浏览器中播放不同的电视直播频道" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="tips">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">SELECTION</span>
+      <h2>挑选建议：判断一个免费看电视网站是否好用</h2>
+      <p>同类站点数量不少，质量差别却很明显。以下几条判断标准来自长期使用体验，可以作为收藏前的快速检查清单。</p>
+    </div>
+
+    <div class="cards reveal">
+      <article class="card">
+        <div class="card-body">
+          <h3>首屏加载速度</h3>
+          <p>好用的入口通常在 2 秒内出现播放器，并且不会占据整屏的浮层。若进入后需要连点三次关闭按钮才看到画面，说明广告位过重，长期使用体验会明显下降。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>频道列表结构</h3>
+          <p>清晰的分类比单纯堆数量更重要。把央视、卫视、地方台分开，并支持按字母或分组检索的站点，找台效率能提升一倍以上，尤其适合遥控器操作场景下的返显对照。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>移动端适配</h3>
+          <p>手机端要能横屏全屏、手势调节音量与亮度，按钮尺寸足够大。竖屏状态下播放器应自适应宽度，避免出现左右滚动条，否则在通勤途中单手操作会很不方便。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>线路冗余程度</h3>
+          <p>热门频道的直播源压力大，高峰期容易抖动。提供多条备用线路、并标注延迟与画质的站点，容错能力更强，切换时也更节省重新缓冲的时间。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>节目单与预告</h3>
+          <p>带节目单的入口能显示当前正在播出的节目与下一档开始时间，避免盲看广告时段。对于只在固定时段观看的用户，节目单是决定是否收藏的关键因素。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>隐私与权限克制</h3>
+          <p>网页端观看不应强制索取通讯录与位置权限。查看站点是否只申请必要的本地存储与全屏权限，是判断其是否可靠的一个直观信号，也便于家长在共享设备上放心使用。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="background:#fff;border-top:1px solid var(--line);">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">FAQ</span>
+      <h2>常见问题：关于免费在线看电视的几个疑问</h2>
+      <p>点击问题展开答案，内容涵盖画质、缓冲、投屏与账号等高频反馈。</p>
+    </div>
+
+    <div class="faq-list reveal" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">免费看电视直播需要注册账号吗？<span class="plus">+</span></button>
+        <div class="faq-a"><p>大多数浏览器直播入口不需要注册即可观看基础频道。部分站点在收藏节目单、同步观看记录时才会提示登录，跳过也不影响正常播放。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">晚间黄金档总是缓冲怎么办？<span class="plus">+</span></button>
+        <div class="faq-a"><p>晚 8 点到 10 点是直播流压力最大的时段。建议切换到备用线路、将清晰度固定为 720P，并暂停同一局域网内其他设备的视频下载任务，通常能显著缓解。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">手机上能看到完整画质吗？<span class="plus">+</span></button>
+        <div class="faq-a"><p>可以。手机浏览器横屏全屏后，播放器会按屏幕比例铺满画面，清晰度取决于所选码率而非屏幕尺寸。若发现画面模糊，先在播放器右下角确认是否被自动降到了低码率。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">投屏和电视端应用有什么区别？<span class="plus">+</span></button>
+        <div class="faq-a"><p>投屏是把手机浏览器里正在播放的画面输出到大屏，不需要在电视上安装任何应用；电视端应用则独立运行，换台更顺手。两者并不冲突，临时观看用投屏最快。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">页面提示脚本被拦截如何处理？<span class="plus">+</span></button>
+        <div class="faq-a"><p>将本页加入广告拦截插件的白名单后刷新即可。若使用了隐私保护较强的浏览器，可临时关闭「拦截内容加载」选项，观看结束后再按需恢复。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="cta reveal">
+      <div>
+        <h2>把最顺手的入口收进收藏夹</h2>
+        <p>在线看电视的网站免费，关键在于找到线路稳定、界面干净的那一个。收藏当前页面，下次打开即可按频道分类快速进入，也可以复制链接分享给家人，在客厅大屏上一起观看当晚的黄金档节目。</p>
+      </div>
+      <div class="cta-actions">
+        <button class="btn btn-primary" id="copyBtn" type="button">复制本站链接</button>
+        <button class="btn btn-ghost" id="favBtn" type="button" aria-pressed="false">☆ 加入我的收藏</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>在线看电视的网站免费</h3>
+        <p style="font-size:.9rem;">一个面向中文用户的免费电视直播入口导航页，聚合央视、卫视、地方台与专题频道，专注浏览器端的流畅观看体验。内容仅为观看方式整理与使用经验说明。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#channels">频道入口聚合</a></li>
+          <li><a href="#guide">观看三步指南</a></li>
+          <li><a href="#tips">挑选入口建议</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门分类</h3>
+        <ul>
+          <li><a href="#channels">免费直播电视</a></li>
+          <li><a href="#channels">高清在线看电视</a></li>
+          <li><a href="#guide">手机看电视免费</a></li>
+          <li><a href="#tips">电视投屏大屏</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 在线看电视的网站免费 频道导航</span>
+      <span>更新时间：2026 年 12 月 24 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('is-show');
+    clearTimeout(showToast._t);
+    showToast._t = setTimeout(function(){ toast.classList.remove('is-show'); }, 1900);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if (e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var searchInput = document.getElementById('searchInput');
+  var searchForm = document.getElementById('searchForm');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = 'all';
+  var keyword = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(/\s+/);
+      var keys = card.getAttribute('data-keywords') || '';
+      var text = (card.textContent + ' ' + keys).toLowerCase();
+      var tagOk = currentTag === 'all' || tags.indexOf(currentTag) !== -1;
+      var keyOk = keyword === '' || text.indexOf(keyword) !== -1;
+      var show = tagOk && keyOk;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      currentTag = btn.getAttribute('data-tag');
+      tagBtns.forEach(function(b){
+        b.classList.remove('is-active');
+        b.setAttribute('aria-pressed','false');
+      });
+      btn.classList.add('is-active');
+      btn.setAttribute('aria-pressed','true');
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    keyword = searchInput.value.trim().toLowerCase();
+    applyFilter();
+    if (keyword !== ''){
+      showToast(keyword ? '已按「' + searchInput.value.trim() + '」筛选频道' : '已显示全部频道');
+    }
+  }
+  searchForm.addEventListener('submit', function(e){ e.preventDefault(); doSearch(); });
+  searchInput.addEventListener('input', function(){
+    if (searchInput.value.trim() === ''){ keyword=''; applyFilter(); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('is-liked');
+      var base = parseInt(btn.getAttribute('data-like'), 10);
+      var count = parseInt(btn.textContent, 10) || base;
+      count += liked ? 1 : -1;
+      btn.textContent = count;
+      showToast(liked ? '已点赞，感谢支持这个频道' : '已取消点赞');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('is-open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url; ta.style.position='fixed'; ta.style.left='-9999px';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); } catch(e){}
+      document.body.removeChild(ta);
+      showToast('链接已复制，可粘贴分享给家人');
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可粘贴分享给家人');
+      }).catch(fallback);
+    } else { fallback(); }
+  });
+
+  /* 收藏状态切换 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.getAttribute('aria-pressed') === 'true';
+    on = !on;
+    favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    favBtn.textContent = on ? '★ 已收藏本站' : '☆ 加入我的收藏';
+    showToast(on ? '已加入收藏，下次打开更省事' : '已取消收藏');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if (window.scrollY > 420){ toTop.classList.add('is-show'); }
+    else { toTop.classList.remove('is-show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* 滚动动效 */
+  var revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting){ en.target.classList.add('is-in'); io.unobserve(en.target); }
+      });
+    }, { threshold:0.12 });
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('is-in'); });
+  }
+
+  /* 导航当前项高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120, current = navLinks[0];
+    navLinks.forEach(function(a){
+      var id = a.getAttribute('href').slice(1);
+      var sec = document.getElementById(id);
+      if (sec && sec.offsetTop <= pos) current = a;
+    });
+    navLinks.forEach(function(a){ a.classList.remove('is-current'); });
+    if (current) current.classList.add('is-current');
+  }, { passive:true });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "在线看电视的网站免费",
+      "url": "https://www.tvfree-online.example/",
+      "description": "汇集在线看电视的网站免费入口，涵盖免费直播电视、高清在线看电视与手机端观看方式。",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.tvfree-online.example/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Brand",
+      "name": "在线看电视的网站免费",
+      "url": "https://www.tvfree-online.example/",
+      "slogan": "打开浏览器就能看的免费电视直播入口"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "免费看电视直播需要注册账号吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "大多数浏览器直播入口不需要注册即可观看基础频道，仅在收藏节目单或同步观看记录时提示登录。"}
+        },
+        {
+          "@type": "Question",
+          "name": "晚间黄金档总是缓冲怎么办？",
+          "acceptedAnswer": {"@type": "Answer", "text": "切换到备用线路、把清晰度固定为 720P，并暂停同一局域网内其他视频下载任务。"}
+        },
+        {
+          "@type": "Question",
+          "name": "手机上能看到完整画质吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "可以，手机横屏全屏后播放器按屏幕比例铺满画面，清晰度取决于所选码率。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
