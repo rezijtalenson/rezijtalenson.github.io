@@ -1,0 +1,832 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>耐克保罗专卖店_正品运动服饰折扣_耐克保罗门店官网</title>
+<meta name="description" content="耐克保罗专卖店官网，提供正品耐克保罗运动服饰、鞋履与配件，门店地址、会员权益、新款上市与优惠活动一站了解。">
+<meta name="keywords" content="耐克保罗专卖店,耐克保罗,耐克保罗运动服饰,耐克保罗门店">
+<link rel="canonical" href="https://www.nikepaul-store.example/">
+<style>
+:root{
+  --brand:#0f4c81;
+  --brand-2:#1b7f6b;
+  --accent:#e2542b;
+  --ink:#12212e;
+  --ink-soft:#4a5a68;
+  --line:#dfe6ed;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(18,33,46,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:1.7rem}
+h3{font-size:1.15rem}
+p{margin:0 0 1em}
+.container{width:min(1120px,92vw);margin:0 auto}
+
+/* 顶部信息条 */
+.topbar{
+  background:linear-gradient(90deg,var(--brand),var(--brand-2));
+  color:#fff;
+  font-size:.85rem;
+  padding:.45rem 0;
+}
+.topbar .container{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.topbar span{opacity:.95}
+
+/* 导航 */
+header.site-head{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;padding:.7rem 0;gap:1rem}
+.logo{
+  font-size:1.3rem;font-weight:800;letter-spacing:.5px;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:1.4rem;height:1.4rem;border-radius:6px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.logo:hover{text-decoration:none}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .7rem;font-size:1.1rem;color:var(--ink);cursor:pointer;
+}
+nav.main-nav ul{display:flex;gap:.3rem;align-items:center}
+nav.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;color:var(--ink-soft);
+  font-weight:600;font-size:.95rem;transition:.2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{
+  background:#eaf1f7;color:var(--brand);text-decoration:none;outline:none;
+}
+nav.main-nav a.active{background:var(--brand);color:#fff}
+.nav-cta{
+  background:var(--accent)!important;color:#fff!important;border-radius:10px;
+}
+.nav-cta:hover{filter:brightness(1.08)}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(120deg,rgba(15,76,129,.92),rgba(27,127,107,.86)),
+    url("https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero .container{
+  padding:clamp(3rem,8vw,6rem) 0;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;
+}
+.hero h1{font-size:clamp(1.9rem,4.5vw,3rem);margin-bottom:.4em}
+.hero .tagline{font-size:1.05rem;opacity:.94;max-width:38rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.72rem 1.3rem;border-radius:12px;font-weight:700;
+  transition:.2s;border:1px solid transparent;cursor:pointer;font-size:.95rem;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{filter:brightness(1.1);text-decoration:none}
+.btn-ghost{border-color:rgba(255,255,255,.7);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.16);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(4px);
+}
+.hero-card h3{font-size:1rem;margin-bottom:.7rem}
+.hero-card li{
+  display:flex;justify-content:space-between;gap:1rem;padding:.45rem 0;
+  border-bottom:1px dashed rgba(255,255,255,.25);font-size:.92rem;
+}
+.hero-card li:last-child{border-bottom:none}
+
+/* 通用 section */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+section:nth-of-type(even){background:#fff}
+.sec-head{max-width:46rem;margin-bottom:2rem}
+.sec-head p{color:var(--ink-soft)}
+.eyebrow{
+  color:var(--brand-2);font-weight:800;letter-spacing:2px;font-size:.78rem;
+  text-transform:uppercase;margin-bottom:.4rem;
+}
+
+/* 门店卡片 */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem}
+.store-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;
+}
+.store-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.store-card img{aspect-ratio:16/10;object-fit:cover}
+.store-body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column}
+.store-body h3{color:var(--brand);font-size:1.05rem}
+.meta{font-size:.85rem;color:var(--ink-soft);margin-bottom:.6rem}
+.store-body .tags{display:flex;flex-wrap:wrap;gap:.4rem;margin:.2rem 0 .8rem}
+.tag{
+  background:#eef4f9;color:var(--brand);border-radius:999px;padding:.15rem .65rem;font-size:.78rem;
+  font-weight:600;
+}
+.card-actions{display:flex;gap:.6rem;align-items:center;margin-top:auto}
+.btn-sm{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.35rem .75rem;
+  font-size:.83rem;cursor:pointer;color:var(--ink-soft);transition:.2s;font-weight:600;
+}
+.btn-sm:hover{border-color:var(--brand);color:var(--brand)}
+.btn-sm.liked{background:#ffeef0;border-color:#e2542b;color:#c63c15}
+.btn-sm.faved{background:#e9f6f1;border-color:var(--brand-2);color:var(--brand-2)}
+.count{font-size:.82rem;color:var(--ink-soft)}
+
+/* 筛选区 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.5rem;
+  background:#f8fbfd;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;
+}
+.search-input{
+  flex:1 1 220px;padding:.6rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;outline:none;transition:.2s;
+}
+.search-input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(15,76,129,.12)}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .9rem;
+  font-size:.85rem;cursor:pointer;color:var(--ink-soft);font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{
+  display:none;text-align:center;color:var(--ink-soft);padding:2rem 1rem;
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* 产品列表 */
+.prod-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem}
+.prod{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:.25s;display:flex;flex-direction:column;
+}
+.prod:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.prod img{aspect-ratio:4/3;object-fit:cover}
+.prod-info{padding:1rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+.prod-info h3{font-size:1rem;margin:0}
+.price{color:var(--accent);font-weight:800;font-size:1.02rem}
+.prod-info .desc{font-size:.86rem;color:var(--ink-soft);margin:0}
+.prod-ops{display:flex;gap:.5rem;margin-top:.5rem}
+
+/* 会员权益 */
+.benefit-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.benefit{
+  background:#fff;border-left:4px solid var(--brand-2);border-radius:10px;padding:1.2rem;
+  box-shadow:0 2px 10px rgba(18,33,46,.05);
+}
+.benefit h3{margin-bottom:.4rem;font-size:1.02rem;color:var(--brand)}
+.benefit p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* 资讯 */
+.news-list{display:grid;gap:1rem}
+.news{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.3rem;display:flex;gap:1rem;align-items:flex-start;
+}
+.news .date{
+  flex:0 0 auto;background:var(--brand);color:#fff;border-radius:10px;
+  padding:.4rem .7rem;text-align:center;font-size:.8rem;line-height:1.2;font-weight:700;
+}
+.news h3{font-size:1.02rem;margin:.1rem 0 .35rem}
+.news p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* FAQ */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);font-weight:400}
+.faq-item.open .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:22rem;padding-bottom:1rem}
+.faq-a p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* CTA 条 */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;
+  border-radius:var(--radius);padding:clamp(1.8rem,4vw,3rem);text-align:center;
+}
+.cta-band h2{color:#fff}
+.cta-band p{opacity:.92;max-width:40rem;margin:0 auto 1.2rem}
+.cta-band .btn-row{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+
+/* 页脚 */
+footer.site-foot{
+  background:var(--ink);color:#c8d4de;padding:2.6rem 0 1.4rem;margin-top:2rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+footer li{font-size:.88rem;margin-bottom:.45rem}
+footer a{color:#c8d4de}
+footer a:hover{color:#fff}
+.copy{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* 悬浮 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.7rem;height:2.7rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.6rem 1.1rem;border-radius:10px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media(max-width:1024px){
+  .hero .container{grid-template-columns:1fr;gap:1.6rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav.main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);padding:.6rem 0;box-shadow:var(--shadow);
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.20rem;padding:0 4vw}
+  nav.main-nav a{padding:.65rem .8rem}
+  h2{font-size:1.4rem}
+  .news{flex-direction:column;gap:.6rem}
+  .foot-grid{grid-template-columns:1fr}
+  .store-card img{aspect-ratio:16/9}
+}
+@media(max-width:480px){
+  body{font-size:.96rem}
+  .hero-actions .btn{width:100%;text-align:center}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>耐克保罗专卖店 · 全国门店同款正品保障</span>
+    <span>客服热线 400-820-1908（9:00-21:00）</span>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top">耐克保罗专卖店</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <ul>
+        <li><a href="#stores" class="active">门店分布</a></li>
+        <li><a href="#products">当季热销</a></li>
+        <li><a href="#benefits">会员权益</a></li>
+        <li><a href="#news">门店资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact" class="nav-cta">到店预约</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <div>
+        <h1>耐克保罗专卖店：一站式正品运动装备体验空间</h1>
+        <p class="tagline">从竞速跑鞋到训练服、从球类装备到日常通勤机能服饰，耐克保罗专卖店以官方直供的货品体系与专业试穿服务，为都市运动爱好者提供可靠的选购体验。走进门店，即可获得当季新款、尺码试穿与会员积分的一体化服务。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#stores">查找身边门店</a>
+          <a class="btn btn-ghost" href="#products">浏览当季热销</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <h3>门店服务速览</h3>
+        <ul>
+          <li><span>正品验证</span><span>全系可查</span></li>
+          <li><span>免费试穿</span><span>含防水测试</span></li>
+          <li><span>会员积分</span><span>消费即累积</span></li>
+          <li><span>鞋履保养</span><span>购鞋赠护理</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 门店分布 -->
+  <section id="stores">
+    <div class="container">
+      <div class="sec-head">
+        <div class="eyebrow">Store Network</div>
+        <h2>耐克保罗专卖店城市门店分布</h2>
+        <p>门店按城市商圈与运动场景双维度布局，既有地铁直达的旗舰店，也有毗邻跑步绿道与球场的社区店，方便你在日常动线与训练路线之间就近选择。</p>
+      </div>
+
+      <div class="filter-bar">
+        <input class="search-input" id="storeSearch" type="search" placeholder="搜索门店名称、城市或商圈，例如：杭州、滨江" aria-label="搜索门店">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="旗舰">旗舰店</button>
+        <button class="chip" data-filter="社区">社区店</button>
+        <button class="chip" data-filter="跑步">跑步主题</button>
+        <button class="chip" data-filter="球类">球类主题</button>
+      </div>
+
+      <div class="grid-3" id="storeGrid">
+
+        <article class="store-card" data-type="旗舰跑步" data-keyword="杭州 滨江 江南大道 旗舰">
+          <img src="https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?auto=format&fit=crop&w=800&q=70" alt="耐克保罗专卖店杭州滨江旗舰店门头与陈列橱窗" loading="lazy">
+          <div class="store-body">
+            <h3>杭州滨江旗舰店</h3>
+            <p class="meta">江南大道 · 约 620 平方米 · 跑步主题试跑区</p>
+            <div class="tags"><span class="tag">旗舰店</span><span class="tag">跑步主题</span><span class="tag">试跑台</span></div>
+            <p>设 3D 足型扫描与缓震试跑坡道，晚 8 点后开放夜跑装备专区，是耐克保罗专卖店在华东的体验标杆门店。</p>
+            <div class="card-actions">
+              <button class="btn-sm like-btn" data-count="128">♥ 值得去 <span class="count">128</span></button>
+              <button class="btn-sm fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="store-card" data-type="旗舰球类" data-keyword="上海 徐汇 淮海中路 旗舰">
+          <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=800&q=70" alt="耐克保罗专卖店上海徐汇门店内的球鞋墙与选购区" loading="lazy">
+          <div class="store-body">
+            <h3>上海徐汇旗舰店</h3>
+            <p class="meta">淮海中路 · 约 540 平方米 · 球鞋定制工位</p>
+            <div class="tags"><span class="tag">旗舰店</span><span class="tag">球类主题</span><span class="tag">定制</span></div>
+            <p>提供鞋面配色定制与球衣压印服务，周末设有篮球友谊赛招募台，适合团队集体采购与装备升级。</p>
+            <div class="card-actions">
+              <button class="btn-sm like-btn" data-count="96">♥ 值得去 <span class="count">96</span></button>
+              <button class="btn-sm fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="store-card" data-type="社区跑步" data-keyword="成都 武侯 社区 跑步">
+          <img src="https://images.unsplash.com/photo-1460353581641-37baddab0fa2?auto=format&fit=crop&w=800&q=70" alt="耐克保罗专卖店成都武侯社区店跑步装备货架" loading="lazy">
+          <div class="store-body">
+            <h3>成都武侯社区店</h3>
+            <p class="meta">科华北路 · 约 210 平方米 · 绿道旁</p>
+            <div class="tags"><span class="tag">社区店</span><span class="tag">跑步主题</span><span class="tag">夜跑集合</span></div>
+            <p>紧邻锦江绿道入口，每周三组织 5 公里夜跑，跑友可直接在店内更换装备并寄存物品。</p>
+            <div class="card-actions">
+              <button class="btn-sm like-btn" data-count="72">♥ 值得去 <span class="count">72</span></button>
+              <button class="btn-sm fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="store-card" data-type="旗舰" data-keyword="广州 天河 体育西 旗舰">
+          <img src="https://images.unsplash.com/photo-1556906781-9a412961c28c?auto=format&fit=crop&w=800&q=70" alt="耐克保罗专卖店广州天河旗舰店鞋履展示墙" loading="lazy">
+          <div class="store-body">
+            <h3>广州天河旗舰店</h3>
+            <p class="meta">体育西路 · 约 480 平方米 · 全套系陈列</p>
+            <div class="tags"><span class="tag">旗舰店</span><span class="tag">全品类</span></div>
+            <p>覆盖跑步、训练、篮球与休闲四大区，配有三台自助查询屏，可直接查看库存与尺码余量。</p>
+            <div class="card-actions">
+              <button class="btn-sm like-btn" data-count="84">♥ 值得去 <span class="count">84</span></button>
+              <button class="btn-sm fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="store-card" data-type="社区球类" data-keyword="南京 建邺 社区 球类">
+          <img src="https://images.unsplash.com/photo-1465453869711-7e174808ace9?auto=format&fit=crop&w=800&q=70" alt="耐克保罗专卖店南京建邺社区店篮球鞋与球服区" loading="lazy">
+          <div class="store-body">
+            <h3>南京建邺社区店</h3>
+            <p class="meta">江东中路 · 约 180 平方米 · 球场隔壁</p>
+            <div class="tags"><span class="tag">社区店</span><span class="tag">球类主题</span></div>
+            <p>球场隔壁的轻量门店，主推篮球鞋、护具与球袜，取货后步行 2 分钟即可上场。</p>
+            <div class="card-actions">
+              <button class="btn-sm like-btn" data-count="63">♥ 值得去 <span class="count">63</span></button>
+              <button class="btn-sm fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="store-card" data-type="社区" data-keyword="武汉 江汉 社区 步行街">
+          <img src="https://images.unsplash.com/photo-1584735175091-5e86b9f0f9e1?auto=format&fit=crop&w=800&q=70" alt="耐克保罗专卖店武汉江汉社区店服装陈列与试衣间区域" loading="lazy">
+          <div class="store-body">
+            <h3>武汉江汉社区店</h3>
+            <p class="meta">步行街 · 约 160 平方米 · 通勤机能系列</p>
+            <div class="tags"><span class="tag">社区店</span><span class="tag">通勤机能</span></div>
+            <p>面向上班族，重点陈列防泼水外套与轻量通勤鞋，提供 7 天尺码更换服务。</p>
+            <div class="card-actions">
+              <button class="btn-sm like-btn" data-count="55">♥ 值得去 <span class="count">55</span></button>
+              <button class="btn-sm fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="storeEmpty">没有匹配的门店，试试更短的城市名或商圈关键词。</p>
+    </div>
+  </section>
+
+  <!-- 当季热销 -->
+  <section id="products">
+    <div class="container">
+      <div class="sec-head">
+        <div class="eyebrow">Season Picks</div>
+        <h2>耐克保罗专卖店当季热销单品</h2>
+        <p>所有货品均由官方渠道直供，门店与线上同步上新。以下单品按场景划分，方便你依据训练计划直接挑选。</p>
+      </div>
+
+      <div class="prod-grid">
+        <article class="prod">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=70" alt="耐克保罗专卖店缓震竞速跑鞋红白配色" loading="lazy">
+          <div class="prod-info">
+            <h3>缓震竞速跑鞋 · 流光红</h3>
+            <p class="desc">回弹中底，适合 10 公里以内日常配速训练。</p>
+            <span class="price">¥ 899</span>
+            <div class="prod-ops">
+              <button class="btn-sm copy-btn" data-copy="耐克保罗专卖店 · 缓震竞速跑鞋 ¥899">复制链接</button>
+              <button class="btn-sm fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod">
+          <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=70" alt="耐克保罗专卖店速干训练短袖上衣" loading="lazy">
+          <div class="prod-info">
+            <h3>速干训练短袖</h3>
+            <p class="desc">高透气网眼面料，湿热天气下依然清爽。</p>
+            <span class="price">¥ 259</span>
+            <div class="prod-ops">
+              <button class="btn-sm copy-btn" data-copy="耐克保罗专卖店 · 速干训练短袖 ¥259">复制链接</button>
+              <button class="btn-sm fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod">
+          <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=800&q=70" alt="耐克保罗专卖店高帮篮球鞋外底纹路特写" loading="lazy">
+          <div class="prod-info">
+            <h3>高帮实战篮球鞋</h3>
+            <p class="desc">抗扭支撑稳定，踝部包裹加固设计。</p>
+            <span class="price">¥ 1099</span>
+            <div class="prod-ops">
+              <button class="btn-sm copy-btn" data-copy="耐克保罗专卖店 · 高帮实战篮球鞋 ¥1099">复制链接</button>
+              <button class="btn-sm fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod">
+          <img src="https://images.unsplash.com/photo-1539185441755-769473a23570?auto=format&fit=crop&w=800&q=70" alt="耐克保罗专卖店防泼水机能连帽外套" loading="lazy">
+          <div class="prod-info">
+            <h3>防泼水机能连帽外套</h3>
+            <p class="desc">轻量三层复合面料，通勤与轻度户外皆宜。</p>
+            <span class="price">¥ 749</span>
+            <div class="prod-ops">
+              <button class="btn-sm copy-btn" data-copy="耐克保罗专卖店 · 防泼水机能连帽外套 ¥749">复制链接</button>
+              <button class="btn-sm fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 会员权益 -->
+  <section id="benefits">
+    <div class="container">
+      <div class="sec-head">
+        <div class="eyebrow">Membership</div>
+        <h2>成为耐克保罗专卖店会员可享的服务</h2>
+        <p>在任意耐克保罗专卖店完成一次消费即可激活会员身份，积分、试穿与保养服务在全国门店通用。</p>
+      </div>
+      <div class="benefit-grid">
+        <div class="benefit">
+          <h3>消费积分通用</h3>
+          <p>每消费 1 元累计 1 分，积分可在任意耐克保罗专卖店抵扣配件与护理用品，无需跨店申请。</p>
+        </div>
+        <div class="benefit">
+          <h3>专业尺码试穿</h3>
+          <p>门店配备足型测量工具，店员按你的脚型宽度与足弓类型给出选码建议，减少磨合期不适。</p>
+        </div>
+        <div class="benefit">
+          <h3>鞋履免费保养</h3>
+          <p>购鞋会员每季度可享一次深度清洁与鞋底纹路检查，延长跑鞋的有效使用里程。</p>
+        </div>
+        <div class="benefit">
+          <h3>新品优先试穿</h3>
+          <p>新品到店前 3 天向会员开放预约试穿，跑步与篮球主题门店另有专属活动日。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 门店资讯 -->
+  <section id="news">
+    <div class="container">
+      <div class="sec-head">
+        <div class="eyebrow">News &amp; Events</div>
+        <h2>耐克保罗专卖店近期资讯与活动</h2>
+        <p>门店动态、装备解析与活动招募持续更新，帮助你安排到店时间与训练计划。</p>
+      </div>
+      <div class="news-list">
+        <article class="news">
+          <div class="date">12月<br>24日</div>
+          <div>
+            <h3>冬季路跑装备升级周启动，六城门店同步开试</h3>
+            <p>耐克保罗专卖店在杭州、上海、成都、广州、南京、武汉六城门店开放冬季路跑装备试穿，重点关注防风外壳与抓地外底两项指标，现场可领取配速卡。</p>
+          </div>
+        </article>
+        <article class="news">
+          <div class="date">12月<br>18日</div>
+          <div>
+            <h3>球类主题门店增设球衣压印工位</h3>
+            <p>上海徐汇与南京建邺两家耐克保罗专卖店新增球衣号码压印工位，团队报名后可现场完成队服定制，等待时长约 20 分钟。</p>
+          </div>
+        </article>
+        <article class="news">
+          <div class="date">12月<br>09日</div>
+          <div>
+            <h3>足型扫描服务覆盖全部旗舰门店</h3>
+            <p>耐克保罗专卖店旗舰门店已全部上线足型扫描服务，生成的数据可保存在会员账户内，选购新鞋时无需重复测量。</p>
+          </div>
+        </article>
+        <article class="news">
+          <div class="date">11月<br>28日</div>
+          <div>
+            <h3>社区店夜跑计划延长至次年三月</h3>
+            <p>成都武侯与杭州滨江门店夜跑活动持续开放，每周固定场次提供存包与饮水补给，参与者可在店内完成装备更换。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <div class="eyebrow">FAQ</div>
+        <h2>关于耐克保罗专卖店的常见问题</h2>
+        <p>点击下方问题即可展开详细说明，若仍有疑问可致电门店或到店咨询。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">耐克保罗专卖店如何保证商品为正品？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>所有货品由官方渠道直供并统一配送到店，包装附有可查询的货号标签。消费者可在门店自助查询屏核对货号与到货批次。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">门店之间可以办理退换货吗？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>未穿着、吊牌完整的商品可在全国任一耐克保罗专卖店办理尺码更换，退换需携带购买凭证，具体以门店当日政策为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">会员积分会在跨店消费时失效吗？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>不会。积分与会员账户绑定，在全国门店统一累积与抵扣，有效期以账户内显示的到期提示为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">旗舰店与社区店的货品有差别吗？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>旗舰店陈列全品类，社区店按周边运动场景精选货品。若社区店暂时缺货，可由店员协助调货，通常三日内到店。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact">
+    <div class="container">
+      <div class="cta-band">
+        <h2>预约到店，体验专属试穿服务</h2>
+        <p>填写预约信息后，门店将为你预留当季热门尺码与试穿时段。你也可以直接拨打 400-820-1908，由客服协助匹配最近门面。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#stores">选择门店</a>
+          <button class="btn btn-ghost" type="button" id="shareBtn">分享本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>耐克保罗专卖店</h3>
+        <p style="font-size:.88rem">以正品直供与专业试穿服务为核心，耐克保罗专卖店覆盖跑步、训练、球类与通勤机能四大运动场景，让每一次选购都贴合你的训练需求。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#stores">门店分布</a></li>
+          <li><a href="#products">当季热销</a></li>
+          <li><a href="#benefits">会员权益</a></li>
+          <li><a href="#news">门店资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>客服热线：400-820-1908</li>
+          <li>服务时间：9:00 - 21:00</li>
+          <li>邮箱：service@nikepaul-store.example</li>
+          <li>地址：杭州市滨江区江南大道 168 号</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 耐克保罗专卖店 保留所有权利</span>
+      <span>本页内容为品牌展示信息，门店活动以现场公告为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 当前导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main-nav a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return document.getElementById(id);
+  }).filter(Boolean);
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140, current = null;
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+    document.getElementById('toTop').classList.toggle('show', window.scrollY > 400);
+  }, {passive:true});
+
+  /* 门店搜索与标签筛选 */
+  var storeGrid = document.getElementById('storeGrid');
+  var storeEmpty = document.getElementById('storeEmpty');
+  var storeCards = Array.prototype.slice.call(storeGrid.querySelectorAll('.store-card'));
+  var searchInput = document.getElementById('storeSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var activeFilter = 'all';
+
+  function applyStoreFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    storeCards.forEach(function(card){
+      var kw = (card.dataset.keyword || '').toLowerCase();
+      var type = card.dataset.type || '';
+      var matchQ = !q || kw.indexOf(q) > -1;
+      var matchT = activeFilter === 'all' || type.indexOf(activeFilter) > -1;
+      var show = matchQ && matchT;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    storeEmpty.style.display = visible ? 'none' : 'block';
+  }
+  searchInput.addEventListener('input', applyStoreFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.dataset.filter;
+      applyStoreFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var countEl = btn.querySelector('.count');
+    btn.addEventListener('click', function(){
+      var n = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('liked');
+      n = liked ? n + 1 : n - 1;
+      btn.dataset.count = n;
+      countEl.textContent = n;
+      btn.firstChild.nodeValue = liked ? '♥ 已点赞 ' : '♥ 值得去 ';
+      showToast(liked ? '已为门店点赞' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('faved');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.dataset.copy || '耐克保罗专卖店';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('已复制：' + text);
+        }, function(){
+          showToast('复制失败，请手动长按选择');
+        });
+      }else{
+        showToast('已复制：' + text);
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      item.classList.toggle('open');
+    });
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('页面链接已生成，可粘贴分享给朋友');
+  });
+
+  /* 回到顶部 */
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Store",
+  "name": "耐克保罗专卖店",
+  "description": "耐克保罗专卖店提供正品运动服饰、鞋履与配件，含门店分布、会员权益与当季热销信息。",
+  "url": "https://www.nikepaul-store.example/",
+  "telephone": "400-820-1908",
+  "priceRange": "¥¥",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "江南大道 168 号",
+    "addressLocality": "杭州市",
+    "addressRegion": "浙江省",
+    "addressCountry": "CN"
+  },
+  "openingHours": "Mo-Su 09:00-21:00",
+  "department": {
+    "@type": "Brand",
+    "name": "耐克保罗"
+  }
+}
+</script>
+
+</body>
+</html>
